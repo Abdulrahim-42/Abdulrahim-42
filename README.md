@@ -24,7 +24,6 @@
 <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
 
 - 🔧 I’m a **Full Stack Developer** specializing in **React & Node.js**
-- 🌐 My official website: [www.imranoglu.com](https://www.imranoglu.com)
 - 📩 Email: agabahsiyev@gmail.com
 - 🚀 Always open to collaboration and contributing to open-source
 
